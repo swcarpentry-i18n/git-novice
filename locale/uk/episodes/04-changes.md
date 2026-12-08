@@ -532,30 +532,27 @@ $ git commit -m "Add some initial cakes"
 Яка(які) з наведених нижче команд збережуть зміни у файлі `myfile.txt` до мого локального Git репозиторію?
 
 1. ```bash
-  $ git commit -m "my recent changes"
-  ```
+   $ git commit -m "my recent changes"
+   ```
 2. ```bash
-  $ git init myfile.txt
-  $ git commit -m "my recent changes"
-  ```
+   $ git init myfile.txt
+   $ git commit -m "my recent changes"
+   ```
 3. ```bash
-  $ git add myfile.txt
-  $ git commit -m "my recent changes"
-  ```
+   $ git add myfile.txt
+   $ git commit -m "my recent changes"
+   ```
 4. ```bash
-  $ git commit -m myfile.txt "my recent changes"
-  ```
+   $ git commit -m myfile.txt "my recent changes"
+   ```
 
 :::::::::::::::  solution
 
 ## Відповідь
 
 1. Створить коміт, лише якщо файли вже були у зоні стейджінгу.
-
 2. Намагатиметься створити новий репозиторій.
-
 3. Правильна відповідь: спочатку додайте файл до зони стейджингу, потім зробіть коміт.
-
 4. Спробує записати коміт файлу з назвою "my recent changes" з повідомленням myfile.txt.
 
 :::::::::::::::::::::::::
