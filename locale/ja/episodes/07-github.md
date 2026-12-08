@@ -17,14 +17,14 @@ exercises: 0
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
-バージョン管理が真価を発揮するのは、他の人々と共同作業を始めるときです。  これを行うために必要な機構のほとんどはすでに揃っています。
+バージョン管理が真価を発揮するのは、他の人々と共同作業を始めるときです。これを行うために必要な機構のほとんどはすでに揃っています。
 唯一欠けているのは、あるリポジトリから別のリポジトリに変更をコピーすることです。
 
-Git のようなシステムを使用すると、任意の 2 つのリポジトリ間で作業結果を動かすことができます。  ただし、実際には、1 つのコピーを中央ハブとして使用し、それを誰かのラップトップではなくウェブ上に
-保管するのが最も簡単です。  ほとんどのプログラマーは、[GitHub](https://github.com) や [Bitbucket](https://bitbucket.org)、あるいは [GitLab](https://gitlab.com/) のようなホスティングサービス
+Git のようなシステムを使用すると、任意の 2 つのリポジトリ間で作業結果を動かすことができます。ただし、実際には、1 つのコピーを中央ハブとして使用し、それを誰かのラップトップではなくウェブ上に
+保管するのが最も簡単です。ほとんどのプログラマーは、[GitHub](https://github.com) や [Bitbucket](https://bitbucket.org)、あるいは [GitLab](https://gitlab.com/) のようなホスティングサービス
 に、これらのメインコピーを保持しています。この長所と短所については、[後のエピソード](13-hosting.md) で探ります。
 
-まずは、現在のプロジェクトに加えた変更を世界と共有することから始めましょう。 この目的のために、_ローカル_ リポジトリにリンクされる _リモート_ リポジトリを作成します。
+まずは、現在のプロジェクトに加えた変更を世界と共有することから始めましょう。この目的のために、_ローカル_ リポジトリにリンクされる _リモート_ リポジトリを作成します。
 
 ## 1\. リモートリポジトリを作成する。
 
@@ -35,7 +35,7 @@ create a new repository called `recipes`:
 
 Name your repository "recipes" and then click "Create Repository".
 
-注: このリポジトリはローカルのリポジトリに接続されるため、空にしておく必要があります。 「Initialize this repository with a README」のチェックを外したままにし、「Add .gitignore」と「Add a license.」の両方のオプションを「None」のままにします。 リポジトリを空にしておく必要がある理由の完全な説明については、以下の「GitHub ライセンスと README ファイル」の演習を参照してください。
+注: このリポジトリはローカルのリポジトリに接続されるため、空にしておく必要があります。 「Initialize this repository with a README」のチェックを外したままにし、「Add .gitignore」と「Add a license.」の両方のオプションを「None」のままにします。リポジトリを空にしておく必要がある理由の完全な説明については、以下の「GitHub ライセンスと README ファイル」の演習を参照してください。
 
 ![](fig/github-create-repo-02.png){alt='The second step in creating a repository on GitHub: filling out the new repository form to provide the repository name, and specify that neither a readme nor a license should be created'}
 
