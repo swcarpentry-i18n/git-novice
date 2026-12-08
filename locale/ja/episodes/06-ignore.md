@@ -17,8 +17,7 @@ exercises: 0
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
-Git に追跡して欲しくないファイル、例えばエディタが作成したバックアップファイルやデータ解析中に作られた中間ファイルなどは、どう対処すればいいのでしょう？
-例として、いくつかファイルを作ってみましょう：
+Git に追跡して欲しくないファイル、例えばエディタが作成したバックアップファイルやデータ解析中に作られた中間ファイルなどは、どう対処すればいいのでしょう？例として、いくつかファイルを作ってみましょう：
 
 ```bash
 $ mkdir receipts
@@ -44,8 +43,7 @@ Untracked files:
 nothing added to commit but untracked files present (use "git add" to track)
 ```
 
-これらのファイルをバージョンコントロールで保存するのはディスク容量の無駄になります。
-さらに、これら全てが表示されると、本当に必要な変更点に集中できなくなってしまうかもしれないので、
+これらのファイルをバージョンコントロールで保存するのはディスク容量の無駄になります。さらに、これら全てが表示されると、本当に必要な変更点に集中できなくなってしまうかもしれないので、
 Git にこれらのファイルを無視してもらいましょう。
 
 これをするには、`.gitignore` というファイルをルートディレクトリに作ります：
@@ -360,7 +358,6 @@ You want to keep them but you do not want to track them through `git`.
 ## Solution
 
 1. append either `log_*`  or  `log*`  as a new entry in your .gitignore
-
 2. track `log_01` using   `git add -f log_01`
 
 :::::::::::::::::::::::::
@@ -373,3 +370,5 @@ You want to keep them but you do not want to track them through `git`.
 - You can list specific files or folders to be ignored by Git, or you can include files that would normally be ignored.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
+
+
