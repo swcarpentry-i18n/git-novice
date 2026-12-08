@@ -1,5 +1,5 @@
 ---
-title: "Додатково: Використання Git з RStudio"
+title: 'Додатково: Використання Git з RStudio'
 teaching: 10
 exercises: 0
 ---
