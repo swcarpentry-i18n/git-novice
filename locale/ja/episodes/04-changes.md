@@ -28,8 +28,7 @@ $ cd ~/Desktop/recipes
 ```
 
 Let's create a file called `guacamole.md` that contains the basic structure of our first recipe.
-`nano` （もしくは好きなテキストエディタ）でファイルを編集しましょう。
-以前 `core.editor` で設定したエディタとは別のエディタで編集しても大丈夫です。 But remember, the steps to create or edit a new file will depend on the editor you choose (it might not be nano). テキストエディタについて復習したい方は、[Unix シェル](https://swcarpentry.github.io/shell-novice/) の [どのエディタ？](https://swcarpentry.github.io/shell-novice/03-create/) のレッスンを見てみてください。
+`nano` （もしくは好きなテキストエディタ）でファイルを編集しましょう。以前 `core.editor` で設定したエディタとは別のエディタで編集しても大丈夫です。 But remember, the steps to create or edit a new file will depend on the editor you choose (it might not be nano). テキストエディタについて復習したい方は、[Unix シェル](https://swcarpentry.github.io/shell-novice/) の [どのエディタ？](https://swcarpentry.github.io/shell-novice/03-create/) のレッスンを見てみてください。
 
 ```bash
 $ nano guacamole.md
@@ -128,16 +127,14 @@ $ git commit -m "Create initial structure for a Guacamole recipe"
 
 `git commit` を使うと、
 Git は `git add` によって一時的に保存されたデータを
-`.git` ディレクトリにコピー、そして永久保存します。
-永久保存されたコピーを [コミット](../learners/reference.md#commit)
-（または [リビジョン](../learners/reference.md#revision))）と呼び、`f22b25e` はコミットの省略されたIDです。 あなたのコミットには別のIDが使われているかもしれません。
+`.git` ディレクトリにコピー、そして永久保存します。永久保存されたコピーを [コミット](../learners/reference.md#commit)
+（または [リビジョン](../learners/reference.md#revision))）と呼び、`f22b25e` はコミットの省略されたIDです。あなたのコミットには別のIDが使われているかもしれません。
 
 `-m` フラグ（「メッセージ」の略）を使い、何を変えて、なぜ変えたのかが後からでも分かるように、簡潔で分かりやすいメッセージを書きましょう。
 `-m` を使わずに `git commit` を使った場合、Git は `nano` （または `core.editor` として設定したエディタ）を開き、もっと長いメッセージを書くことができます。
 
 [良いコミットメッセージ][commit-messages] は、どのような変更が行われたのかが分かる短い文（50字以下）
-で始まります。 大抵のメッセージは、「このコミットを適用すると・・<commit message here>」という文が完全文になるように書かれます。
-もっと詳しく書きたい場合は、このメッセージの後に改行してからノートを加えましょう。 ここには、なぜこのような変更をしたのか、この変更によって何が影響を受けるかなどといった事を書くといいでしょう。
+で始まります。大抵のメッセージは、「このコミットを適用すると・・<commit message here>」という文が完全文になるように書かれます。もっと詳しく書きたい場合は、このメッセージの後に改行してからノートを加えましょう。ここには、なぜこのような変更をしたのか、この変更によって何が影響を受けるかなどといった事を書くといいでしょう。
 
 今の状態で `git status` を走らせると：
 
@@ -150,8 +147,7 @@ On branch main
 nothing to commit, working tree clean
 ```
 
-といったように、最新の状態であることを教えてくれます。
-つい先程、何をしたのかを見たい場合は `git log` を使って、 Git にプロジェクトの履歴を表示してもらいましょう：
+といったように、最新の状態であることを教えてくれます。つい先程、何をしたのかを見たい場合は `git log` を使って、 Git にプロジェクトの履歴を表示してもらいましょう：
 
 ```bash
 $ git log
@@ -165,8 +161,7 @@ Date:   Thu Aug 22 09:51:46 2013 -0400
     Create initial structure for a Guacamole recipe
 ```
 
-`git log` は、リポジトリに施された全てのコミットを最新のものから順に表示します。
-各コミットには、省略されていないコミットID（以前 `git commit` で表示された省略IDと同じ字列で始まります）、コミットの著者、作成日時、そして、コミットが作られた時につけられたログメッセージが含まれています。
+`git log` は、リポジトリに施された全てのコミットを最新のものから順に表示します。各コミットには、省略されていないコミットID（以前 `git commit` で表示された省略IDと同じ字列で始まります）、コミットの著者、作成日時、そして、コミットが作られた時につけられたログメッセージが含まれています。
 
 :::::::::::::::::::::::::::::::::::::::::  callout
 
@@ -211,10 +206,7 @@ Changes not staged for commit:
 no changes added to commit (use "git add" and/or "git commit -a")
 ```
 
-最後に表示された文が一番重要です："no changes added to commit" （「変更点はコミットに追加されていません」）。
-私達はファイルを編集したのですが、まだ Git にこの変更点を保存したいということを（`git add` で）伝えていないし、それを（`git commit` で）保存もしていません。
-というわけで、これらをやってみましょう。 変更点を保存する前に見直すのは、習慣づけると良いでしょう。 見直すには `git diff` を使いましょう。
-これによって、今のファイルの状態と、一つ前までのファイルの状態との違いを確かめることができます：
+最後に表示された文が一番重要です："no changes added to commit" （「変更点はコミットに追加されていません」）。私達はファイルを編集したのですが、まだ Git にこの変更点を保存したいということを（`git add` で）伝えていないし、それを（`git commit` で）保存もしていません。というわけで、これらをやってみましょう。変更点を保存する前に見直すのは、習慣づけると良いでしょう。見直すには `git diff` を使いましょう。これによって、今のファイルの状態と、一つ前までのファイルの状態との違いを確かめることができます：
 
 ```bash
 $ git diff
@@ -236,14 +228,12 @@ index df0654a..315bf3a 100644
 
 すると、暗号のようなメッセージが出力されます。
 これらのメッセージは、エディタや `patch` といったプログラムで使われる
-一連のコマンドで、ファイルをどうやって再構成するのかが書かれています。
-分かりやすいように、一文ずつ見てみましょう：
+一連のコマンドで、ファイルをどうやって再構成するのかが書かれています。分かりやすいように、一文ずつ見てみましょう：
 
 1. 最初の文は、Git が古いバージョンと新しいバージョンのファイルをUnix の`diff`コマンドと同じように、二つのファイルを比べていることを表しています。
 2. 次に、Git が比べているファイルの正確なバージョンを表示しています。`df0654a` と `315bf3a` はコンピュータが作成した、各バージョン"につけられたIDです。
 3. 3・4つ目の文章は、変更されているファイルの名前を表示しています。
-4. 残りの文章が一番重要です。ここに、何が変わり、どの行が変更されたのかが記されています。
-   特に、この`+` マークは、どこに文章が加えられたのかを表しています。
+4. 残りの文章が一番重要です。ここに、何が変わり、どの行が変更されたのかが記されています。特に、この`+` マークは、どこに文章が加えられたのかを表しています。
 
 変更点を確認したら、コミットしましょう：
 
@@ -263,8 +253,7 @@ no changes added to commit (use "git add" and/or "git commit -a")
 ```
 
 おっと、
-初めに `git add` を使わなかったので、 Git はコミットさせてくれませんでした。
-直しましょう：
+初めに `git add` を使わなかったので、 Git はコミットさせてくれませんでした。直しましょう：
 
 ```bash
 $ git add guacamole.md
@@ -277,9 +266,7 @@ $ git commit -m "Add ingredients for basic guacamole"
 ```
 
 Git は変更をコミットする前に、コミットしたいファイルを
-追加するように要求してきます。 これによって、変更点をこまめに、そして論理的に分割して保存ができ、大きな変更をひとまとめに保存しなくてもよくなります。
-例えば、論文にいくつか引用源を加えるとします。
-これらの引用源、そして使われた参考文献の目録を、まだ書き終わっていない結論とは_別に_保存したい場合はどうすればいいのでしょう。
+追加するように要求してきます。これによって、変更点をこまめに、そして論理的に分割して保存ができ、大きな変更をひとまとめに保存しなくてもよくなります。例えば、論文にいくつか引用源を加えるとします。これらの引用源、そして使われた参考文献の目録を、まだ書き終わっていない結論と&#x306F;_&#x5225;&#x306B;_&#x4FDD;存したい場合はどうすればいいのでしょう。
 
 Git には、まだコミットされていない[changeset](../learners/reference.md#changeset)（一連の変更点）を一時的に保存・把握するために使われる、_staging area_（ステージング・エリア）と呼ばれる特殊な場所が存在します。
 
@@ -287,10 +274,8 @@ Git には、まだコミットされていない[changeset](../learners/referen
 
 ## ステージングエリア
 
-仮にGit を、プロジェクトの一生の間に起こった変更内容を「スナップショット」として保存するものとして考えると、`git add` は_何が_スナップショットに含まれる（ステージングエリアに入れる）のかを指定して、`git commit` は_実際にスナップショットを撮り_、コミットとして永久保存します。
-`git commit` と入力した際にステージングエリアに何もなかった場合、Git は`git commit -a` もしくは `git commit --all` を入力するように言ってきます。このコマンドは、写真を撮る時の「全員集合！」のようなもので、全ての変更点を強制的にコミットできます。
-ですが、大抵は、コミットしたい変更点のみをステージングエリアに入れるほうが良いでしょう。これによって、不要な変更点を間違えてコミットすることもありません。 （集合写真の例に例えると、メイクの不完全なエキストラがステージの上を横断しているのを一緒に撮ってしまった、みたいなものです。）
-ですので、ステージングエリアにどの変更点を入れるかは自分で管理しましょう。さもないと、必要以上に「git コミットやり直す」で検索をかけることになるでしょう。
+仮にGit を、プロジェクトの一生の間に起こった変更内容を「スナップショット」として保存するものとして考えると、`git add` &#x306F;_&#x4F55;&#x304C;_&#x30B9;ナップショットに含まれる（ステージングエリアに入れる）のかを指定して、`git commit` &#x306F;_&#x5B9F;際にスナップショットを撮り_、コミットとして永久保存します。
+`git commit` と入力した際にステージングエリアに何もなかった場合、Git は`git commit -a` もしくは `git commit --all` を入力するように言ってきます。このコマンドは、写真を撮る時の「全員集合！」のようなもので、全ての変更点を強制的にコミットできます。ですが、大抵は、コミットしたい変更点のみをステージングエリアに入れるほうが良いでしょう。これによって、不要な変更点を間違えてコミットすることもありません。（集合写真の例に例えると、メイクの不完全なエキストラがステージの上を横断しているのを一緒に撮ってしまった、みたいなものです。）ですので、ステージングエリアにどの変更点を入れるかは自分で管理しましょう。さもないと、必要以上に「git コミットやり直す」で検索をかけることになるでしょう。
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -344,8 +329,7 @@ $ git add guacamole.md
 $ git diff
 ```
 
-何も表示されませんでした。Git が見た限りでは、保存したい変更点と今ディレクトリ内にあるファイルには、これといった違いは無いということになります。
-ですが、こう入力すると：
+何も表示されませんでした。Git が見た限りでは、保存したい変更点と今ディレクトリ内にあるファイルには、これといった違いは無いということになります。ですが、こう入力すると：
 
 ```bash
 $ git diff --staged
@@ -366,8 +350,7 @@ index 315bf3a..b36abfd 100644
  ## Instructions
 ```
 
-以前コミットされた状態のファイルとステージングエリアにある変更点の違いが表示されます。
-変更内容を保存しましょう：
+以前コミットされた状態のファイルとステージングエリアにある変更点の違いが表示されます。変更内容を保存しましょう：
 
 ```bash
 $ git commit -m "Modify guacamole to the traditional recipe"
@@ -419,7 +402,7 @@ Date:   Thu Aug 22 09:51:46 2013 -0400
 
 ## 文字ごとの違いを表示する
 
-時折、例えばテキストドキュメントなど、列ごとの違いを表示するのは大雑把すぎる場合があります。 こういう時は、`git diff` の `--color-words` オプションを使えば、色で文字ごとの違いを表示してくれるので、大変便利です。
+時折、例えばテキストドキュメントなど、列ごとの違いを表示するのは大雑把すぎる場合があります。こういう時は、`git diff` の `--color-words` オプションを使えば、色で文字ごとの違いを表示してくれるので、大変便利です。
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
@@ -427,8 +410,7 @@ Date:   Thu Aug 22 09:51:46 2013 -0400
 
 ## ログをめくる
 
-`git log` の出力がスクリーンよりも長いと、`git` はスクリーンに収まるようにログを分割して表示するプログラムを使います。
-この "pager" （ページャ）というプログラムが開くと、一番下の列がプロンプトではなく、`:` になります。
+`git log` の出力がスクリーンよりも長いと、`git` はスクリーンに収まるようにログを分割して表示するプログラムを使います。この "pager" （ページャ）というプログラムが開くと、一番下の列がプロンプトではなく、`:` になります。
 
 - ページャを閉じるには <kbd>Q</kbd> を押してください。
 - 次のページを表示するには <kbd>Spacebar</kbd>を押してください。
@@ -440,7 +422,7 @@ Date:   Thu Aug 22 09:51:46 2013 -0400
 
 ## ログの出力を制限する
 
-`git log` の出力がスクリーン全体を埋めないようにするために、Gitが表示するコミットの数を `-N` で変えることができます。この `N`は、表示したいコミットの数を表しています。 例えば、最新のコミットの情報だけを表示したい場合は、こう入力します：
+`git log` の出力がスクリーン全体を埋めないようにするために、Gitが表示するコミットの数を `-N` で変えることができます。この `N`は、表示したいコミットの数を表しています。例えば、最新のコミットの情報だけを表示したい場合は、こう入力します：
 
 ```bash
 $ git log -1
@@ -466,7 +448,7 @@ $ git log --oneline
 f22b25e Create initial structure for a Guacamole recipe
 ```
 
-`--oneline` オプションを他のオプションと組み合わせることもできます。 便利な組み合わせの一つとして、 `--graph` を追加すると、コミット履歴をテキストベースのグラフとして表示し、どのコミットが現在の `HEAD`、現在のブランチ `main`、あるいは[その他の Git リファレンス][git-references]に関連しているかを示すことができます：
+`--oneline` オプションを他のオプションと組み合わせることもできます。便利な組み合わせの一つとして、 `--graph` を追加すると、コミット履歴をテキストベースのグラフとして表示し、どのコミットが現在の `HEAD`、現在のブランチ `main`、あるいは[その他の Git リファレンス][git-references]に関連しているかを示すことができます：
 
 ```bash
 $ git log --oneline --graph
@@ -486,8 +468,7 @@ $ git log --oneline --graph
 
 Git でディレクトリを使用する際は、以下の二点を覚えておきましょう。
 
-1. Git はディレクトリ単体を追跡することはなく、ディレクトリ内のファイルのみを追跡します。
-   自分で試してみてください：
+1. Git はディレクトリ単体を追跡することはなく、ディレクトリ内のファイルのみを追跡します。自分で試してみてください：
 
 ```bash
 $ mkdir cakes
@@ -501,7 +482,7 @@ the list of untracked files even if we explicitly add it (_via_ `git add`) to ou
 repository. たまに `.gitkeep` ファイルが空のディレクトリ内にあるのは、このためです。 The sole purpose of `.gitkeep` files is to populate a directory so that Git adds it to the repository. The name `.gitkeep` is just a convention, and in fact, you can name these files anything you like.
 
 2. If you create a directory in your Git repository and populate it with files,
-   you can add all the files in the directory at once by referring to the directory in your `git add` command. Try it for yourself:
+  you can add all the files in the directory at once by referring to the directory in your `git add` command. Try it for yourself:
 
 ```bash
 $ touch cakes/brownie_cakes/lemon_drizzle
@@ -575,11 +556,8 @@ to my local Git repository?
 ## Solution
 
 1. Would only create a commit if files have already been staged.
-
 2. Would try to create a new repository.
-
 3. Is correct: first add the file to the staging area, then commit.
-
 4. Would try to commit a file "my recent changes" with the message myfile.txt.
 
 :::::::::::::::::::::::::
@@ -594,9 +572,9 @@ The staging area can hold changes from any number of files
 that you want to commit as a single snapshot.
 
 1. Add some text to `guacamole.md` noting the rough price of the
-   ingredients.
+  ingredients.
 2. Create a new file `groceries.md` with a list of products and
-   their prices for different markets.
+  their prices for different markets.
 3. Add changes from both files to the staging area,
    and commit those changes.
 
