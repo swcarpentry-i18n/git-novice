@@ -262,15 +262,15 @@ telling them how to reconstruct one file given the other.
 If we break it down into pieces:
 
 1. The first line tells us that Git is producing output similar to the Unix `diff` command
-   comparing the old and new versions of the file.
+  comparing the old and new versions of the file.
 2. The second line tells exactly which versions of the file
-   Git is comparing;
-   `df0654a` and `315bf3a` are unique computer-generated labels for those versions.
+  Git is comparing;
+  `df0654a` and `315bf3a` are unique computer-generated labels for those versions.
 3. The third and fourth lines once again show the name of the file being changed.
 4. The remaining lines are the most interesting, they show us the actual differences
-   and the lines on which they occur.
-   In particular,
-   the `+` marker in the first column shows where we added a line.
+  and the lines on which they occur.
+  In particular,
+  the `+` marker in the first column shows where we added a line.
 
 After reviewing our change, it's time to commit it:
 
@@ -560,7 +560,7 @@ $ git log --oneline --graph
 Two important facts you should know about directories in Git.
 
 1. Git does not track directories on their own, only files within them.
-   Try it for yourself:
+  Try it for yourself:
 
 ```bash
 $ mkdir cakes
@@ -575,7 +575,7 @@ repository. This is the reason why you will sometimes see `.gitkeep` files
 in otherwise empty directories. The sole purpose of `.gitkeep` files is to populate a directory so that Git adds it to the repository. The name `.gitkeep` is just a convention, and in fact, you can name these files anything you like.
 
 2. If you create a directory in your Git repository and populate it with files,
-   you can add all the files in the directory at once by referring to the directory in your `git add` command. Try it for yourself:
+  you can add all the files in the directory at once by referring to the directory in your `git add` command. Try it for yourself:
 
 ```bash
 $ touch cakes/brownie_cakes/lemon_drizzle
@@ -649,11 +649,8 @@ to my local Git repository?
 ## Solution
 
 1. Would only create a commit if files have already been staged.
-
 2. Would try to create a new repository.
-
 3. Is correct: first add the file to the staging area, then commit.
-
 4. Would try to commit a file "my recent changes" with the message myfile.txt.
 
 :::::::::::::::::::::::::
@@ -668,9 +665,9 @@ The staging area can hold changes from any number of files
 that you want to commit as a single snapshot.
 
 1. Add some text to `guacamole.md` noting the rough price of the
-   ingredients.
+  ingredients.
 2. Create a new file `groceries.md` with a list of products and
-   their prices for different markets.
+  their prices for different markets.
 3. Add changes from both files to the staging area,
    and commit those changes.
 
